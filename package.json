@@ -1,0 +1,27 @@
+{
+  "name": "codex-blender-mcp",
+  "version": "0.1.0",
+  "description": "Servidor MCP local para Blender y Codex",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "esbuild src/index.mjs --bundle --platform=node --format=esm --outfile=dist/index.js",
+    "start": "node dist/index.js",
+    "smoke": "node scripts/smoke-test.mjs"
+  },
+  "keywords": [
+    "blender",
+    "mcp",
+    "codex",
+    "3d"
+  ],
+  "author": "Local developer",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.11"
+  }
+}

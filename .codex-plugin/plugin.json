@@ -1,0 +1,35 @@
+{
+  "name": "codex-blender-mcp",
+  "version": "0.1.0",
+  "description": "Servidor MCP local para controlar Blender desde Codex con herramientas de escena, mallas, materiales y exportacion.",
+  "author": {
+    "name": "Local developer"
+  },
+  "license": "MIT",
+  "keywords": [
+    "blender",
+    "mcp",
+    "3d",
+    "mesh",
+    "codex"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Codex Blender MCP",
+    "shortDescription": "Edita archivos .blend y mallas 3D desde Codex.",
+    "longDescription": "Plugin local para Codex que expone un servidor MCP de Blender con herramientas para inspeccionar escenas, crear geometria, editar mallas, aplicar modificadores, exportar archivos y ejecutar Python dentro de Blender.",
+    "developerName": "Local developer",
+    "category": "Engineering",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Abre este .blend y resume la escena.",
+      "Crea una base 3D simple y exportala a STL.",
+      "Edita esta malla con extrusiones, bevel y materiales."
+    ],
+    "brandColor": "#E87A12"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "blender": {
+      "command": "node",
+      "args": [
+        "./dist/index.js"
+      ],
+      "env": {
+        "BLENDER_TIMEOUT_MS": "180000"
+      }
+    }
+  }
+}
