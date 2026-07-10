@@ -36,6 +36,29 @@ codex plugin marketplace add "c:\Users\LabiPC2\OneDrive - Universidad San Sebast
 
 3. Instala o habilita el plugin `codex-blender-mcp` desde Codex.
 
+## Instalacion natural para IA en Windows
+
+Si una persona o una IA ya tiene este repositorio localmente, la forma mas simple de dejarlo instalable en Codex es:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\scripts\install-codex-blender-mcp.ps1
+```
+
+Ese script:
+
+- ejecuta `npm install`
+- ejecuta `npm run build`
+- copia el plugin a `~/plugins/codex-blender-mcp`
+- actualiza `~/.agents/plugins/marketplace.json`
+
+Con eso, un agente puede resolver la instalacion usando una sola orden natural despues de ubicar el repo.
+
+Si solo quieres refrescar la entrada del marketplace y el plugin ya esta construido:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\scripts\install-codex-blender-mcp.ps1 -SkipNpmInstall -SkipBuild
+```
+
 ## Uso recomendado
 
 - Usa rutas absolutas para `.blend`, importaciones y exportaciones.
